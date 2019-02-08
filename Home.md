@@ -1,4 +1,7 @@
 Welcome to the networktacacs- wiki!
+# topologie
+![](https://github.com/cyberlook/networktacacs-/blob/master/architecturesimplifi%C3%A9e.png)
+
 ## 1. Install the packet
 sudo apt-get install tacacs+
 
@@ -131,6 +134,7 @@ group = Test_Group {
         default service = deny
         service = exec {
         priv-lvl = 2
+        }
         login = password1
         enable = password1
 }
